@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Shared/">
+    <File Path="../Admin/KE03_INTDEV_SE_2_Base/MatrixInc.db" />
+  </Folder>
+  <Project Path="../Admin/KE03_INTDEV_SE_2_Base/KE03_INTDEV_SE_2_Base.csproj" />
+  <Project Path="../DataAccessLayer/DataAccessLayer.csproj" />
+  <Project Path="../Webshop/KE03_INTDEV_SE_1_Base/KE03_INTDEV_SE_1_Base.csproj" />
+</Solution>
